@@ -1,4 +1,6 @@
 #!/bin/bash
 set -euo pipefail
 
-export PATH="$PATH:/usr/games"
+sudo apt-get update
+sudo apt-get install -y sl
+python3 -m pip install --user debugpy
