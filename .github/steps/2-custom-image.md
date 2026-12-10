@@ -31,8 +31,8 @@ Let's create this file and set a few of the most common settings. For other opti
 
    ```json
    {
-     "name": "Basic Dev Environment",
-     "image": "mcr.microsoft.com/devcontainers/base:debian"
+     "name": "Universal - Latest",
+     "image": "mcr.microsoft.com/devcontainers/universal:latest"
    }
    ```
 
@@ -46,22 +46,13 @@ Let's create this file and set a few of the most common settings. For other opti
 
 1. Expand the lower panel and select the **TERMINAL** tab.
 
-1. Use the following command to check the tool versions again. Notice that none are installed now!
+1. Use the following command to check the tool versions again. Notice they are the same as in the previous step.
 
    ```bash
    node --version
    dotnet --version
    python --version
    gh --version
-   ```
-
-1. ⚠️ There is currently a bug with Codespaces that expects [Git-LFS](https://git-lfs.com/) to be installed. Run the following command to remove the affected Git hooks.
-
-   ```bash
-   rm .git/hooks/post-checkout
-   rm .git/hooks/post-commit
-   rm .git/hooks/post-merge
-   rm .git/hooks/pre-push
    ```
 
 1. With our new configuration verified, let's commit the changes. Use VS Code's source control tools or the below terminal command.
